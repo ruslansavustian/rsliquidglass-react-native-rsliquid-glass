@@ -1,0 +1,26 @@
+{
+  "name": "@rsliquidglass/react-native",
+  "version": "0.1.0",
+  "description": "Native iOS 26 Liquid Glass components for React Native.",
+  "main": "src/index.tsx",
+  "react-native": "src/index.tsx",
+  "files": [
+    "ios",
+    "src",
+    "README.md",
+    "RSLiquidGlass.podspec"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "react-native": ">=0.80.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "react": "19.2.0",
+    "react-native": "0.83.2",
+    "typescript": "^5.8.3"
+  }
+}
