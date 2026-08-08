@@ -1,6 +1,7 @@
 import {
   Platform,
   requireNativeComponent,
+  type ColorValue,
   type StyleProp,
   type ViewStyle,
   type ViewProps,
@@ -18,6 +19,8 @@ type NativeTabChangeEvent = {
 };
 
 type NativeRSLiquidGlassTabBarProps = ViewProps & {
+  activeColor?: ColorValue;
+  inactiveColor?: ColorValue;
   items: RSLiquidGlassTabItem[];
   onTabChange: (event: NativeTabChangeEvent) => void;
   selectedIndex: number;
@@ -31,6 +34,8 @@ export const isRSLiquidGlassSupported =
   Platform.OS === 'ios' && Number(Platform.Version) >= 26;
 
 export type RSLiquidGlassTabBarProps = {
+  activeColor?: ColorValue;
+  inactiveColor?: ColorValue;
   items: RSLiquidGlassTabItem[];
   onSelect: (index: number) => void;
   selectedIndex: number;
@@ -39,6 +44,8 @@ export type RSLiquidGlassTabBarProps = {
 
 /** iOS 26+ system tab bar. Render only when isRSLiquidGlassSupported is true. */
 export function RSLiquidGlassTabBar({
+  activeColor,
+  inactiveColor,
   items,
   onSelect,
   selectedIndex,
@@ -50,6 +57,8 @@ export function RSLiquidGlassTabBar({
 
   return (
     <NativeRSLiquidGlassTabBar
+      activeColor={activeColor}
+      inactiveColor={inactiveColor}
       items={items}
       onTabChange={event => onSelect(event.nativeEvent.index)}
       selectedIndex={selectedIndex}

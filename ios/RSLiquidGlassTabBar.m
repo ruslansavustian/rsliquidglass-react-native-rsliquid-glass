@@ -72,6 +72,8 @@ RCT_EXPORT_MODULE(RSLiquidGlassTabBar)
 RCT_REMAP_VIEW_PROPERTY(items, tabDefinitions, NSArray)
 RCT_EXPORT_VIEW_PROPERTY(selectedIndex, NSInteger)
 RCT_EXPORT_VIEW_PROPERTY(onTabChange, RCTDirectEventBlock)
+RCT_REMAP_VIEW_PROPERTY(activeColor, tintColor, UIColor)
+RCT_REMAP_VIEW_PROPERTY(inactiveColor, unselectedItemTintColor, UIColor)
 
 - (UIView *)view
 {

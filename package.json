@@ -1,6 +1,6 @@
 {
   "name": "@rsliquidglass/react-native",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Native iOS 26 Liquid Glass components for React Native.",
   "main": "src/index.tsx",
   "react-native": "src/index.tsx",
