@@ -27,8 +27,8 @@ if (isRSLiquidGlassSupported) {
   return (
     <RSLiquidGlassTabBar
       items={[
-        { key: 'home', title: 'Home', nativeSymbol: 'house' },
-        { key: 'profile', title: 'Profile', nativeSymbol: 'person' },
+        { title: 'Home', nativeSymbol: 'house' },
+        { title: 'Profile', nativeSymbol: 'person' },
       ]}
       onSelect={setSelectedIndex}
       selectedIndex={selectedIndex}
