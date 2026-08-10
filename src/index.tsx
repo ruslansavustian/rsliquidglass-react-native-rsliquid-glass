@@ -78,7 +78,8 @@ const NativeRSLiquidGlassSearchBar =
   );
 
 export const isRSLiquidGlassSupported =
-  Platform.OS === 'ios' && Number(Platform.Version) >= 26;
+  Platform.OS === 'ios' &&
+  Number.parseInt(String(Platform.Version), 10) >= 26;
 
 export type RSLiquidGlassTabBarProps = {
   activeColor?: ColorValue;
